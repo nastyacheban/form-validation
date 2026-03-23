@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Валідація форми на JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Форма реєстрації</h1>
+
+        <form id="registrationForm">
+            <label for="name">Ім’я</label>
+            <input type="text" id="name" name="name" placeholder="Введіть ім’я">
+
+            <label for="email">Email</label>
+            <input type="text" id="email" name="email" placeholder="Введіть email">
+
+            <label for="password">Пароль</label>
+            <input type="password" id="password" name="password" placeholder="Введіть пароль">
+
+            <label for="confirmPassword">Підтвердіть пароль</label>
+            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Повторіть пароль">
+
+            <button type="submit">Зареєструватися</button>
+        </form>
+
+        <p id="message"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
